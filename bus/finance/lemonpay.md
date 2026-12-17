@@ -1,7 +1,7 @@
 # The Accounting Game: Play by Play
 
 | Chapter | Transactions | Amount | Total Cash | Inventory Value |
-|:---:|:---:|:---:|:---:|:---:|
+|:---:|:---|:---:|:---:|:---:|
 | I | Original Investment | + $5.00 | $5.00 | $0.00 |
 | I | Parent's IOU (Loan) | + $10.00 | $15.00 | $0.00 |
 | I | 50 Lemons | - $10.00 | $5.00 | $0.00 |
